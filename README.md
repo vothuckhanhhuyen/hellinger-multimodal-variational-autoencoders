@@ -1,8 +1,6 @@
 <h2 align="center">Hellinger Multimodal Variational Autoencoders</h2>
 <p align="center"><a href="https://vothuckhanhhuyen.github.io">Huyen Vo</a> · <a href="https://machinelearning.uni-saarland.de/isabel-valera/">Isabel Valera</a></p>
 
----
-
 <p align="center"><a href="https://proceedings.mlr.press/v300/vo26b.html"><img src="https://img.shields.io/badge/AISTATS-2026-b31b1b.svg" height="28" alt="AISTATS 2026"></a> <a href="environment.yml"><img src="https://img.shields.io/badge/python-3.5-3776AB?logo=python&logoColor=white" height="28" alt="Python"></a> <a href="https://pytorch.org/"><img src="https://img.shields.io/badge/PyTorch-1.4-EE4C2C?logo=pytorch&logoColor=white" height="28" alt="PyTorch"></a></p>
 
 ## Overview
