@@ -41,9 +41,9 @@ To select between the available models (MVAE, MMVAE, MoPoE, HELVAE, and MoHELVAE
 ```
 By default, each experiment runs with `METHOD="helvae"`.
 
-### Running Bimodal Celeba
-```bash
-./job_celeba_helvae.sh
+### Bimodal Celeba
+```
+bash job_celeba_helvae.sh
 ```
 
 ### Notebook for Toy Dataset Example
