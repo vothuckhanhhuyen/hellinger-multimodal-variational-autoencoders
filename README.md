@@ -7,7 +7,7 @@
 
 Official PyTorch implementation for HELVAE, published at **AISTATS 2026**.
 
-This repository is based on the implementation of the ICLR 2021 paper **[Generalized Multimodal ELBO](https://github.com/thomassutter/MoPoE)**.
+This repository is based on the implementation of **[MoPoE](https://github.com/thomassutter/MoPoE)** (Generalized Multimodal ELBO, ICLR 2021).
 
 <p align="center"><img src="plots/distributions_experts.png" width="100%" alt="PoE, MoE and Hölder aggregation of three Gaussian experts"></p>
 
@@ -31,7 +31,7 @@ curl -L -o tmp.zip https://drive.google.com/drive/folders/1lr-laYwjDq3AzalaIe9jN
 unzip tmp.zip
 unzip celeba_data.zip -d data/
 ```
-Please note that all the material downloaded are from the official implementation of the ICLR 2021 paper [Generalized Multimodal ELBO](https://github.com/thomassutter/MoPoE).
+All downloaded material comes from the official [MoPoE](https://github.com/thomassutter/MoPoE) implementation.
 
 ## Running
 
