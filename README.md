@@ -1,5 +1,4 @@
 <h2 align="center">Hellinger Multimodal Variational Autoencoders</h2>
-
 <p align="center"><a href="https://vothuckhanhhuyen.github.io">Huyen Vo</a> · <a href="https://machinelearning.uni-saarland.de/isabel-valera/">Isabel Valera</a></p>
 
 ---
